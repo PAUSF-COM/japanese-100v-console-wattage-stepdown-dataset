@@ -1,0 +1,23 @@
+﻿id,device,psu_architecture,rated_input_v,typical_power_w,peak_power_w,min_safe_transformer_va,recommended_stepdown,safety_note
+famicom-hvc001,Nintendo Famicom (HVC-001),External PSU (HVC-002),100,8,12,50,ATABA 100W / 200W,Safe on 50W+ or regulated 9V DC center-negative EU PSU
+fds-hvc022,Famicom Disk System (HVC-022),External PSU (HVC-025),100,10,15,50,ATABA 100W / 200W,Drive motor peaks on disk spin; or run on 6x C batteries
+twin-famicom-an500,Sharp Twin Famicom (AN-500 / AN-505),External PSU (7.6V),100,18,25,100,ATABA 100W / 200W,Both Famicom + disk drive draw up to 25VA peak
+super-famicom-shvc001,Super Famicom (SHVC-001),External PSU (HVC-002),100,10,18,50,ATABA 100W / 200W,"FX-chip carts (Star Fox, Yoshi's Island) pull near 18VA"
+satellaview-shvc029,Super Famicom + Satellaview (SHVC-029),Combined External PSUs,100,22,30,100,ATABA 100W / 200W,Satellaview adds extra receiver board current
+n64-nus001,Nintendo 64 JP (NUS-001),External Brick (NUS-002),100,19,25,100,ATABA 100W / 200W,Or direct EU PAL NUS-002 brick (no transformer needed)
+gamecube-dol001,Nintendo GameCube JP (DOL-001),External Brick (DOL-002),100,39,45,100,ATABA 100W / 200W,Or direct EU PAL DOL-002 brick (230V -> 12V DC)
+wii-rvl001,Nintendo Wii JP (RVL-001),External Brick (RVL-002),100,18,53,150,ATABA 200W,Or direct EU PAL RVL-002 brick (230V -> 12V DC)
+megadrive1-haa2510,Sega Mega Drive 1 JP (HAA-2510),External PSU (SA-160A),100,12,18,50,ATABA 100W / 200W,Linear 100V brick runs cooler on true 100V step-down
+megadrive-tower,Sega Mega Drive + Mega CD + 32X,3x External PSUs,100,35,50,150,ATABA 200W,3 bricks together require 150VA-200W capacity
+saturn-hst3200,Sega Saturn JP (HST-3200 / 3220),Internal 100V PSU,100,15,25,100,ATABA 100W / 200W,Internal 100V PSU; NEVER use passive EU plug adapter
+dreamcast-hkt3000,Sega Dreamcast JP (HKT-3000),Internal 100V PSU,100,22,30,100,ATABA 100W / 200W,22W continuous + GD-ROM seek spikes; ATABA 200W ideal
+pc-engine-pi-tg001,NEC PC Engine / CoreGrafx,External PSU (PAD-105),100,8,12,50,ATABA 100W / 200W,Center-negative (-) 5.5x2.1mm jack
+pc-engine-duo-r,NEC PC Engine Duo / Duo-R / RX,External PSU,100,16,22,100,ATABA 100W / 200W,"Duo-R/RX uses Center-Positive (+), original Duo Center-Negative (-)"
+neo-geo-aes,SNK Neo Geo AES JP,External PSU (PRO-POW/3),100,15,22,100,ATABA 100W / 200W,Verify 5V vs 9-10V brick matching exact serial revision
+ps1-scph1000,Sony PlayStation 1 JP (SCPH-1000/5500/7000),Internal 100V PSU,100,10,17,50,ATABA 100W / 200W,Internal 100V PSU; step-down mandatory unless PicoPSU swapped
+ps2-fat-scph10000,Sony PlayStation 2 Fat JP (SCPH-10000/30000),Internal 100V PSU,100,38,79,200,ATABA 200W / 300W,Early SCPH-10000/30000 draw up to 79W peak with HDD/network
+ps2-slim-70000,Sony PlayStation 2 Slim JP (SCPH-70000),External Brick (8.5V),100,25,45,100,ATABA 100W / 200W,External PSU is 100-240V on many slim revisions (check label!)
+ps3-cecha00,Sony PlayStation 3 Fat Launch JP (CECHA00),Internal Universal PSU (labeled 100V),100,190,380,500,ATABA 500W (or verify 100-240V APS),Massive inrush & sustained ~200W load; never under-size transformer
+pioneer-ld-cldr9g,Pioneer LaserDisc Player JP (CLD-R5 / CLD-R9G / DVL-9),Internal 100V Linear/Switching PSU,100,35,55,150,ATABA 200W / 300W,Dual-side mechanism motor draw peaks during tray/alpha-turn flip
+fujicascope-projector,Fujicascope / Elmo Vintage 8mm Projector JP,Internal 100V Motor + Halogen Lamp,100,140,220,500,ATABA 500W+,Halogen projection lamp (100-150W) + AC motor require 2.5x headroom
+nec-pc8801-msx,Retro JP Microcomputer (MSX2 / PC-8801 / X68000),Internal 100V PSU,100,65,130,300,ATABA 300W / 500W,CRT monitor + floppy drives push inrush current; allow 300W+

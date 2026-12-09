@@ -1,0 +1,18 @@
+{
+  "title": "Japanese 100V Console Wattage & Step-Down Matrix",
+  "id": "quedejapon/japanese-100v-console-wattage-stepdown-dataset",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0"
+    }
+  ],
+  "keywords": [
+    "retro-gaming",
+    "power-supply",
+    "step-down-transformer",
+    "100v",
+    "electronics",
+    "wattage"
+  ],
+  "description": "Measured typical & peak wattage (W), safety margin transformer VA ratings & ATABA step-down tiers for 22 Japanese 100V retro consoles, LaserDisc decks & projectors (EN/ES)."
+}
